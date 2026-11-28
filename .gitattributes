@@ -1,0 +1,47 @@
+# 自动识别文本；源码、配置和文档统一使用 LF。
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+*.cfg text eol=lf
+*.ini text eol=lf
+*.csv text eol=lf
+*.ipynb text eol=lf
+*.sh text eol=lf
+*.c text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.cu text eol=lf
+*.cuh text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Windows PowerShell 脚本使用 CRLF。
+*.ps1 text eol=crlf
+
+# 图片、视频、模型和归档不进行文本转换。
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.bmp binary
+*.gif binary
+*.webp binary
+*.mp4 binary
+*.pdf binary
+*.pt binary
+*.pth binary
+*.safetensors binary
+*.bin binary
+*.rec binary
+*.idx binary
+*.zip binary
+*.gz binary
+*.bz2 binary
+*.xz binary
+*.7z binary
+*.rar binary

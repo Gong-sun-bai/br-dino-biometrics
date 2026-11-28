@@ -1,0 +1,19 @@
+# 说明：这是运行本项目所需的核心依赖列表。
+# 你的 conda 环境已经安装了这些包；这里仅用于记录与复现（不要求你升级/降级）。
+
+# Core
+torch==2.3.1+cu118
+torchvision==0.18.1+cu118
+
+# LoRA
+peft==0.11.1
+accelerate==0.31.0
+
+# Data
+mxnet==1.7.0.post2
+numpy==1.26.4
+pillow==11.3.0
+
+# Utils
+tqdm==4.67.1
+matplotlib==3.9.4
